@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "MicroHub Enterprise Website"
+version = "1.0.0"
+id = "artifacts/microhub-site"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 24945
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/microhub-site run dev"
+
+[services.env]
+PORT = "24945"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/microhub-site", "run", "build"]
+publicDir = "artifacts/microhub-site/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

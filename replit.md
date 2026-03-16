@@ -91,6 +91,25 @@ Generated Zod schemas from the OpenAPI spec (e.g. `HealthCheckResponse`). Used b
 
 Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHealthCheck`, `healthCheck`).
 
+### `artifacts/microhub-site` (`@workspace/microhub-site`)
+
+MicroHub enterprise technology company website — pure HTML/CSS/JavaScript, no framework. Served via Vite's `publicDir` pointing to `microhub/`.
+
+- **Tech stack**: HTML5, CSS3, Vanilla JS, Bootstrap 5, Bootstrap Icons, Three.js, Inter font
+- **Design**: Premium teal (#0D9488) + dark color scheme targeting Indian B2B enterprise market
+- **Pages**: 35+ pages across 5 sections:
+  - `microhub/index.html` — homepage with Three.js animated globe + star field, marquee ticker, stats, testimonials, CTA
+  - `microhub/who-we-are.html` — company page
+  - `microhub/what-we-do/solutions/` — CRM, Ticketing, Inventory, HR/Payroll, Task Management, Financial
+  - `microhub/what-we-do/services/` — IT Setup, Networking, Servers, AMC, Support, Cybersecurity, Web Dev, ERP Apps
+  - `microhub/what-we-do/hardware/` — Laptops, Desktops, Smartphones, Mac, Printers, Networking HW, Accessories
+  - `microhub/insights/` — Blog, Pricing, ROI Calculator, Case Studies, Knowledge Base, Whitepapers
+  - `microhub/get-started/` — Login, Signup
+  - `microhub/legal/` — Privacy, Terms, Security
+- **JS modules**: `assets/js/navigation.js` (mega menu), `animations.js` (Three.js + typewriter), `forms.js` (ROI calc), `auth.js` (login/signup), `main.js` (scroll reveal + counters)
+- CSS depth conventions: root pages use `assets/`, insights/get-started use `../assets/`, what-we-do/** use `../../assets/`
+- **Vite config**: `publicDir` points to `../../microhub/`, `strict: false` for cross-directory file access
+
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
