@@ -1,0 +1,873 @@
+<section class="hero-section" style="min-height:100vh;background:linear-gradient(135deg,#071A17 0%,#0F172A 50%,#0F1F1C 100%);position:relative;display:flex;align-items:center;overflow:hidden;padding:72px 0 44px">
+  <canvas id="hero-canvas" style="position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:0.7"></canvas>
+  <div style="position:absolute;top:15%;left:5%;width:320px;height:320px;background:radial-gradient(circle,rgba(13,148,136,0.18) 0%,transparent 70%);pointer-events:none;animation:float-slow 8s ease-in-out infinite"></div>
+  <div style="position:absolute;bottom:10%;right:5%;width:250px;height:250px;background:radial-gradient(circle,rgba(20,184,166,0.12) 0%,transparent 70%);pointer-events:none;animation:float-slow 10s ease-in-out 2s infinite"></div>
+
+  <div class="container position-relative" style="z-index:1">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="fade-in-up-1">
+          <div class="section-label" style="background:rgba(13,148,136,0.18);color:var(--primary-light)">
+            <i class="bi bi-lightning-charge-fill"></i> Enterprise Technology Platform
+          </div>
+        </div>
+        <h1 class="fade-in-up-2" style="color:var(--white);font-size:clamp(1.65rem,3.2vw,2.55rem);font-weight:600;line-height:1.1;margin-bottom:1.1rem">
+          Powering Businesses with<br>
+          <span id="typewriter-text" style="color:var(--primary-light)">Smart Software Solutions</span><span class="typewriter-cursor"></span>
+        </h1>
+        <p class="fade-in-up-3" style="color:rgba(255,255,255,0.65);font-size:1.1rem;margin-bottom:2rem;max-width:500px;line-height:1.8">
+          From CRM to cybersecurity, hardware procurement to ERP deployment &mdash; MicroHub is your single technology partner for end-to-end business transformation.
+        </p>
+        <div class="fade-in-up-4 d-flex gap-3 flex-wrap hero-btns">
+          <a href="get-started/signup.html" class="btn-primary-custom pulse-anim">
+            Start Free Trial <i class="bi bi-arrow-right"></i>
+          </a>
+          <a href="what-we-do/solutions/crm.html" class="btn-outline-custom" style="border-color:rgba(255,255,255,0.3);color:var(--white)">
+            <i class="bi bi-play-circle"></i> See Solutions
+          </a>
+        </div>
+
+        <div class="fade-in-up-4 d-flex align-items-center gap-4 mt-4 flex-wrap" style="transition-delay:0.6s">
+          <div style="display:flex;align-items:center;gap:0.4rem;color:rgba(255,255,255,0.5);font-size:0.82rem">
+            <i class="bi bi-check-circle-fill" style="color:var(--primary-light)"></i> No credit card required
+          </div>
+          <div style="display:flex;align-items:center;gap:0.4rem;color:rgba(255,255,255,0.5);font-size:0.82rem">
+            <i class="bi bi-check-circle-fill" style="color:var(--primary-light)"></i> 14-day free trial
+          </div>
+          <div style="display:flex;align-items:center;gap:0.4rem;color:rgba(255,255,255,0.5);font-size:0.82rem">
+            <i class="bi bi-check-circle-fill" style="color:var(--primary-light)"></i> Cancel anytime
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 hero-globe-wrap">
+        <div class="hero-visual-stage fade-in-up-4">
+          <div class="hero-globe-shell">
+            <canvas id="globe-canvas" class="hero-globe-canvas" width="500" height="500"></canvas>
+          </div>
+
+          <a href="what-we-do/solutions/crm.html" class="hero-product-card hero-product-card--crm">
+            <span class="hero-product-icon"><i class="bi bi-people"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">CRM System</span>
+              <span class="hero-product-meta">Leads and pipeline</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+
+          <a href="what-we-do/solutions/ticketing.html" class="hero-product-card hero-product-card--ticketing">
+            <span class="hero-product-icon"><i class="bi bi-ticket-detailed"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">Ticketing</span>
+              <span class="hero-product-meta">Support and SLAs</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+
+          <a href="what-we-do/solutions/inventory.html" class="hero-product-card hero-product-card--inventory">
+            <span class="hero-product-icon"><i class="bi bi-box-seam"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">Inventory</span>
+              <span class="hero-product-meta">Stock and warehouses</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+
+          <a href="what-we-do/solutions/hr-payroll.html" class="hero-product-card hero-product-card--hr">
+            <span class="hero-product-icon"><i class="bi bi-person-badge"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">HR / Payroll</span>
+              <span class="hero-product-meta">Payroll operations</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+
+          <a href="what-we-do/solutions/task-management.html" class="hero-product-card hero-product-card--task">
+            <span class="hero-product-icon"><i class="bi bi-kanban"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">Task Management</span>
+              <span class="hero-product-meta">Projects and teams</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+
+          <a href="what-we-do/solutions/financial.html" class="hero-product-card hero-product-card--finance">
+            <span class="hero-product-icon"><i class="bi bi-currency-rupee"></i></span>
+            <span class="hero-product-copy">
+              <span class="hero-product-name">Financial</span>
+              <span class="hero-product-meta">GST and accounts</span>
+              <span class="hero-product-link">Explore <i class="bi bi-arrow-right"></i></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee-track">
+    <span class="marquee-item"><i class="bi bi-code-square"></i> CRM System</span>
+    <span class="marquee-item"><i class="bi bi-shield-lock"></i> Cybersecurity</span>
+    <span class="marquee-item"><i class="bi bi-laptop"></i> Premium Hardware</span>
+    <span class="marquee-item"><i class="bi bi-cloud-check"></i> Cloud Infrastructure</span>
+    <span class="marquee-item"><i class="bi bi-box-seam"></i> Inventory Management</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> 24/7 Support</span>
+    <span class="marquee-item"><i class="bi bi-currency-rupee"></i> Financial Management</span>
+    <span class="marquee-item"><i class="bi bi-grid-3x3-gap"></i> ERP Solutions</span>
+    <span class="marquee-item"><i class="bi bi-hdd-rack"></i> Server Setup</span>
+    <span class="marquee-item"><i class="bi bi-globe"></i> Website Development</span>
+    <span class="marquee-item"><i class="bi bi-code-square"></i> CRM System</span>
+    <span class="marquee-item"><i class="bi bi-shield-lock"></i> Cybersecurity</span>
+    <span class="marquee-item"><i class="bi bi-laptop"></i> Premium Hardware</span>
+    <span class="marquee-item"><i class="bi bi-cloud-check"></i> Cloud Infrastructure</span>
+    <span class="marquee-item"><i class="bi bi-box-seam"></i> Inventory Management</span>
+    <span class="marquee-item"><i class="bi bi-headset"></i> 24/7 Support</span>
+    <span class="marquee-item"><i class="bi bi-currency-rupee"></i> Financial Management</span>
+    <span class="marquee-item"><i class="bi bi-grid-3x3-gap"></i> ERP Solutions</span>
+    <span class="marquee-item"><i class="bi bi-hdd-rack"></i> Server Setup</span>
+    <span class="marquee-item"><i class="bi bi-globe"></i> Website Development</span>
+  </div>
+</div>
+
+<section class="section-pad capabilities-section" style="background:var(--white)">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-grid"></i> Our Capabilities</div>
+      <h2 class="section-title">Everything Your Business Needs</h2>
+      <p class="section-desc mx-auto">Three integrated business verticals, one trusted technology partner &mdash; MicroHub covers every layer of your digital infrastructure.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <div class="flip-card" data-tilt>
+          <div class="flip-card-inner">
+            <div class="flip-card-front flip-card-front--software">
+              <div class="flip-front-img">
+                <div class="flip-front-icon-ring">
+                  <i class="bi bi-code-slash"></i>
+                </div>
+              </div>
+              <div class="flip-front-body">
+                <span class="flip-tag">Software</span>
+                <h3 class="flip-title">Software Solutions</h3>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i> Hover to explore</p>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="flip-back-header">
+                <div class="flip-back-icon"><i class="bi bi-code-slash"></i></div>
+                <h4>Software Solutions</h4>
+              </div>
+              <p class="flip-back-desc">Purpose-built enterprise software to automate, scale, and streamline every department.</p>
+              <ul class="flip-back-list">
+                <li><i class="bi bi-check-circle-fill"></i> CRM, Ticketing &amp; Inventory</li>
+                <li><i class="bi bi-check-circle-fill"></i> HR, Payroll &amp; Financial</li>
+                <li><i class="bi bi-check-circle-fill"></i> Task &amp; Project Management</li>
+                <li><i class="bi bi-check-circle-fill"></i> Custom ERP Applications</li>
+              </ul>
+              <a href="what-we-do/solutions/crm.html" class="flip-cta">Explore Software <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <div class="flip-card flip-card--accent" data-tilt>
+          <div class="flip-card-inner">
+            <div class="flip-card-front flip-card-front--infrastructure">
+              <div class="flip-front-img">
+                <div class="flip-front-icon-ring" style="border-color:rgba(255,255,255,0.4)">
+                  <i class="bi bi-server"></i>
+                </div>
+              </div>
+              <div class="flip-front-body">
+                <span class="flip-tag">Services</span>
+                <h3 class="flip-title">IT Infrastructure</h3>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i> Hover to explore</p>
+              </div>
+            </div>
+            <div class="flip-card-back flip-card-back--teal">
+              <div class="flip-back-header">
+                <div class="flip-back-icon" style="background:var(--primary);color:var(--white)"><i class="bi bi-server"></i></div>
+                <h4>IT Infrastructure</h4>
+              </div>
+              <p class="flip-back-desc">End-to-end infrastructure &mdash; design, deploy, secure, and maintain your entire IT ecosystem.</p>
+              <ul class="flip-back-list">
+                <li><i class="bi bi-check-circle-fill"></i> Server Setup &amp; Cloud Migration</li>
+                <li><i class="bi bi-check-circle-fill"></i> Network Design &amp; Implementation</li>
+                <li><i class="bi bi-check-circle-fill"></i> Cybersecurity &amp; Compliance</li>
+                <li><i class="bi bi-check-circle-fill"></i> AMC &amp; Remote Technical Support</li>
+              </ul>
+              <a href="what-we-do/services/it-setup.html" class="flip-cta">Explore Services <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <div class="flip-card" data-tilt>
+          <div class="flip-card-inner">
+            <div class="flip-card-front flip-card-front--hardware">
+              <div class="flip-front-img">
+                <div class="flip-front-icon-ring" style="border-color:rgba(96,165,250,0.5)">
+                  <i class="bi bi-laptop" style="color:#93C5FD"></i>
+                </div>
+              </div>
+              <div class="flip-front-body">
+                <span class="flip-tag">Hardware</span>
+                <h3 class="flip-title">Hardware Solutions</h3>
+                <p class="flip-hint"><i class="bi bi-arrow-repeat me-1"></i> Hover to explore</p>
+              </div>
+            </div>
+            <div class="flip-card-back">
+              <div class="flip-back-header">
+                <div class="flip-back-icon" style="background:#EFF6FF;color:#2563EB"><i class="bi bi-laptop"></i></div>
+                <h4>Hardware Solutions</h4>
+              </div>
+              <p class="flip-back-desc">Source premium enterprise hardware from top global brands &mdash; delivered and configured by our certified team.</p>
+              <ul class="flip-back-list">
+                <li><i class="bi bi-check-circle-fill"></i> Laptops, Desktops &amp; Mac Devices</li>
+                <li><i class="bi bi-check-circle-fill"></i> Smartphones &amp; Mobile Devices</li>
+                <li><i class="bi bi-check-circle-fill"></i> Printers &amp; Networking Hardware</li>
+                <li><i class="bi bi-check-circle-fill"></i> Bulk Procurement &amp; Warranty</li>
+              </ul>
+              <a href="what-we-do/hardware/laptops.html" class="flip-cta">Explore Hardware <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--accent)">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-app-indicator"></i> Software Products</div>
+      <h2 class="section-title">Purpose-Built Business <span>Applications</span></h2>
+      <p class="section-desc mx-auto">Each module is designed to solve a specific operational challenge, and they work seamlessly together.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="what-we-do/solutions/crm.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-people"></i></div>
+            <div>
+              <h4>CRM System</h4>
+              <p class="text-muted small mb-2">Manage leads, track deals, and nurture customer relationships with intelligent automation.</p>
+              <span class="badge-custom">Sales &amp; Marketing</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="what-we-do/solutions/ticketing.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-ticket-detailed"></i></div>
+            <div>
+              <h4>Ticketing System</h4>
+              <p class="text-muted small mb-2">Streamline support operations with smart ticket routing, SLAs, and real-time dashboards.</p>
+              <span class="badge-custom">Customer Support</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="what-we-do/solutions/inventory.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-box-seam"></i></div>
+            <div>
+              <h4>Inventory Management</h4>
+              <p class="text-muted small mb-2">Real-time stock visibility, automated reordering, and multi-warehouse management.</p>
+              <span class="badge-custom">Operations</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <a href="what-we-do/solutions/hr-payroll.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-person-badge"></i></div>
+            <div>
+              <h4>HR / Payroll Management</h4>
+              <p class="text-muted small mb-2">Automate payroll, manage attendance, leaves, appraisals, and compliance effortlessly.</p>
+              <span class="badge-custom">Human Resources</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <a href="what-we-do/solutions/task-management.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-kanban"></i></div>
+            <div>
+              <h4>Task Management</h4>
+              <p class="text-muted small mb-2">Kanban boards, Gantt charts, and team collaboration tools for high-performance teams.</p>
+              <span class="badge-custom">Productivity</span>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <a href="what-we-do/solutions/financial.html" class="card-custom d-block">
+          <div class="d-flex align-items-start gap-3">
+            <div class="card-icon flex-shrink-0"><i class="bi bi-currency-rupee"></i></div>
+            <div>
+              <h4>Financial Management</h4>
+              <p class="text-muted small mb-2">GST-compliant accounting, invoicing, budgeting, and real-time financial reporting.</p>
+              <span class="badge-custom">Finance</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="container position-relative">
+    <div class="stats-shell reveal">
+      <div class="stats-copy">
+        <div class="stats-eyebrow">Operational Snapshot</div>
+        <h3>Enterprise delivery, measured in outcomes.</h3>
+        <p>Scale, uptime, and support reliability presented in a tighter format so the section feels lighter on the page.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter-num" data-target="500" data-suffix="+">500+</span></div>
+          <div class="stat-label">Enterprise Clients</div>
+          <div class="stat-note">Across software, hardware, and managed services.</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter-num" data-target="40" data-suffix="+">40+</span></div>
+          <div class="stat-label">Software Modules</div>
+          <div class="stat-note">Ready-to-deploy apps and department workflows.</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter-num" data-target="99" data-suffix=".9%">99.9%</span></div>
+          <div class="stat-label">Uptime SLA</div>
+          <div class="stat-note">Built for business continuity and stable operations.</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter-num" data-target="8" data-suffix=" yrs">8 yrs</span></div>
+          <div class="stat-label">Industry Experience</div>
+          <div class="stat-note">Execution experience across Indian SMEs and enterprises.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad why-microhub-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-star-fill"></i> Why MicroHub</div>
+      <h2 class="section-title">One Partner for Your <span>Entire Tech Stack</span></h2>
+      <p class="section-desc mx-auto">Products, infrastructure, and hardware should feel connected. MicroHub is built so your business does not have to stitch that experience together on its own.</p>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5">
+        <div class="why-command-panel reveal">
+          <div class="why-command-noise" aria-hidden="true"></div>
+          <div class="why-command-copy">
+            <div class="why-command-badge"><i class="bi bi-layers-half"></i> Unified Technology Model</div>
+            <h3 class="why-command-title">Software products, infrastructure delivery, and premium hardware work better when they are planned together.</h3>
+            <p class="why-command-desc">That is where MicroHub is different. You get launch-ready software, secure rollout support, and ongoing service continuity under one execution layer.</p>
+          </div>
+
+          <div class="why-visual-panel" aria-hidden="true">
+            <div class="why-visual-header">
+              <span class="why-visual-label">Highlighted Stack</span>
+              <span class="why-visual-status">Live</span>
+            </div>
+            <div class="why-visual-pills">
+              <span>CRM</span>
+              <span>Inventory</span>
+              <span>HR / Payroll</span>
+              <span>Financial</span>
+              <span>Server Setup</span>
+              <span>Cybersecurity</span>
+            </div>
+            <div class="why-visual-metrics">
+              <div class="why-visual-metric">
+                <strong>40+</strong>
+                <span>Modules</span>
+              </div>
+              <div class="why-visual-metric">
+                <strong>24/7</strong>
+                <span>Support</span>
+              </div>
+              <div class="why-visual-metric">
+                <strong>99.9%</strong>
+                <span>Uptime SLA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-command-footer">
+            <a href="who-we-are.html" class="btn-primary-custom">Learn About Us <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="why-benefit-grid">
+          <article class="why-benefit-card reveal" data-delay="60">
+            <div class="why-benefit-top">
+              <span class="why-benefit-num">01</span>
+              <div class="why-benefit-icon"><i class="bi bi-rocket-takeoff"></i></div>
+            </div>
+            <h3>Launch Faster</h3>
+            <p>Pre-configured software modules and guided deployment shorten your go-live cycle.</p>
+          </article>
+
+          <article class="why-benefit-card reveal" data-delay="120">
+            <div class="why-benefit-top">
+              <span class="why-benefit-num">02</span>
+              <div class="why-benefit-icon"><i class="bi bi-grid-1x2"></i></div>
+            </div>
+            <h3>Products That Connect</h3>
+            <p>CRM, HR, finance, inventory, and support workflows are designed to operate as one stack.</p>
+            <div class="why-benefit-tags">
+              <span>CRM</span>
+              <span>HR</span>
+              <span>Finance</span>
+              <span>Inventory</span>
+            </div>
+          </article>
+
+          <article class="why-benefit-card reveal" data-delay="180">
+            <div class="why-benefit-top">
+              <span class="why-benefit-num">03</span>
+              <div class="why-benefit-icon"><i class="bi bi-shield-check"></i></div>
+            </div>
+            <h3>India-First Compliance</h3>
+            <p>Built around GST, payroll requirements, local operational needs, and secure access control.</p>
+          </article>
+
+          <article class="why-benefit-card reveal" data-delay="240">
+            <div class="why-benefit-top">
+              <span class="why-benefit-num">04</span>
+              <div class="why-benefit-icon"><i class="bi bi-headset"></i></div>
+            </div>
+            <h3>One Support Loop</h3>
+            <p>You do not chase separate vendors. Software, infra, and hardware requests stay under one team.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad infra-section">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-tools"></i> Infrastructure Services</div>
+      <h2 class="section-title">Build a <span>Bulletproof</span> IT Foundation</h2>
+      <p class="section-desc mx-auto">From initial setup to ongoing maintenance, our certified engineers handle every aspect of your technology infrastructure.</p>
+    </div>
+    <div class="infra-ops">
+      <div class="infra-command reveal reveal-delay-1">
+        <div class="infra-command-content">
+          <div class="infra-command-visual" aria-hidden="true">
+            <div class="infra-command-placeholder">
+              <i class="bi bi-image"></i>
+              <span>Infrastructure Image Placeholder</span>
+            </div>
+          </div>
+          <h3>Secure rollout, stable networks, and support that stays switched on.</h3>
+          <p>We design, secure, and maintain the systems your team depends on every day.</p>
+          <div class="infra-command-points">
+            <span class="infra-command-point"><i class="bi bi-check2"></i> Rollout-ready setups</span>
+            <span class="infra-command-point"><i class="bi bi-check2"></i> Compliance-focused security</span>
+            <span class="infra-command-point"><i class="bi bi-check2"></i> Ongoing AMC + remote support</span>
+          </div>
+          <div class="infra-command-footer">
+            <a href="what-we-do/services/it-setup.html" class="infra-command-cta">Plan Your Infrastructure <i class="bi bi-arrow-right"></i></a>
+            <div class="infra-command-notes">
+              <span class="infra-note-pill">Certified engineers</span>
+              <span class="infra-note-pill">24/7 response loop</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="infra-service-cluster reveal reveal-delay-2">
+        <a href="what-we-do/services/it-setup.html" class="infra-service-card infra-service-card--setup">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-pc-display"></i></div>
+            <span class="infra-service-pill">Deployment</span>
+          </div>
+          <h5>IT Setup &amp; Rollout</h5>
+          <p>Office deployment, device onboarding, and complete workspace setup.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a href="what-we-do/services/networking.html" class="infra-service-card infra-service-card--networking">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-diagram-3"></i></div>
+            <span class="infra-service-pill">Connectivity</span>
+          </div>
+          <h5>Networking</h5>
+          <p>LAN, WAN, and Wi-Fi design with stable, scalable coverage.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a href="what-we-do/services/cybersecurity.html" class="infra-service-card infra-service-card--security">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-shield-lock"></i></div>
+            <span class="infra-service-pill">Protection</span>
+          </div>
+          <h5>Cybersecurity</h5>
+          <p>Threat prevention, hardening, audits, and continuous safeguards.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a href="what-we-do/services/servers.html" class="infra-service-card infra-service-card--servers">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-hdd-rack"></i></div>
+            <span class="infra-service-pill">Compute</span>
+          </div>
+          <h5>Server Setup</h5>
+          <p>On-prem, hybrid, and cloud systems built for uptime and control.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a href="what-we-do/services/support.html" class="infra-service-card infra-service-card--support">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-headset"></i></div>
+            <span class="infra-service-pill">Support</span>
+          </div>
+          <h5>Remote Support</h5>
+          <p>Fast troubleshooting, issue handling, and continuous assistance.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+
+        <a href="what-we-do/services/amc.html" class="infra-service-card infra-service-card--amc">
+          <div class="infra-service-top">
+            <div class="infra-service-icon"><i class="bi bi-shield-check"></i></div>
+            <span class="infra-service-pill">Continuity</span>
+          </div>
+          <h5>AMC Plans</h5>
+          <p>Preventive maintenance contracts that keep systems dependable.</p>
+          <span class="infra-service-link">Explore <i class="bi bi-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--white)">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-chat-quote"></i> Testimonials</div>
+      <h2 class="section-title">Trusted by <span>India's Best Teams</span></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"MicroHub's CRM transformed how we manage our 80-person sales team. Pipeline visibility went from chaos to crystal clear. Our revenue grew 35% in the first quarter."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RS</div>
+            <div><div class="testimonial-name">Rahul Sharma</div><div class="testimonial-role">VP Sales, TechVenture India</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"The IT infrastructure setup was completed in under a week &mdash; our entire 300-seat office, fully networked, secured, and running. Exceptional execution."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PM</div>
+            <div><div class="testimonial-name">Priya Mehta</div><div class="testimonial-role">CTO, FinEdge Solutions</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"We procured 200 laptops through MicroHub at better pricing than any direct vendor. Delivery was on time, all configured exactly to spec. Highly recommended."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div><div class="testimonial-name">Anil Kumar</div><div class="testimonial-role">Head of IT, Growfast Logistics</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--accent)">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between mb-5 flex-wrap gap-3 reveal">
+      <div>
+        <div class="section-label"><i class="bi bi-journal"></i> Insights</div>
+        <h2 class="section-title mb-0">Latest from the <span>Blog</span></h2>
+      </div>
+      <a href="insights/blog.html" class="btn-outline-custom">View All Posts <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-1">
+        <div class="blog-card">
+          <div class="blog-card-img-placeholder"><i class="bi bi-shield-lock"></i></div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Cybersecurity</span>
+            <h4 class="blog-card-title"><a href="insights/blog.html">Top 10 Cybersecurity Practices Every Indian SME Must Adopt in 2026</a></h4>
+            <div class="blog-card-meta">
+              <span><i class="bi bi-calendar3"></i> Mar 10, 2026</span>
+              <span><i class="bi bi-clock"></i> 6 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-2">
+        <div class="blog-card">
+          <div class="blog-card-img-placeholder"><i class="bi bi-graph-up"></i></div>
+          <div class="blog-card-body">
+            <span class="blog-tag">ERP</span>
+            <h4 class="blog-card-title"><a href="insights/blog.html">Why ERP Implementation Fails &mdash; and How to Get It Right the First Time</a></h4>
+            <div class="blog-card-meta">
+              <span><i class="bi bi-calendar3"></i> Mar 5, 2026</span>
+              <span><i class="bi bi-clock"></i> 8 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6 reveal reveal-delay-3">
+        <div class="blog-card">
+          <div class="blog-card-img-placeholder"><i class="bi bi-laptop"></i></div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Hardware</span>
+            <h4 class="blog-card-title"><a href="insights/blog.html">MacBook vs Dell vs Lenovo: The Ultimate Business Laptop Guide 2026</a></h4>
+            <div class="blog-card-meta">
+              <span><i class="bi bi-calendar3"></i> Feb 28, 2026</span>
+              <span><i class="bi bi-clock"></i> 5 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--white)">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label mx-auto"><i class="bi bi-award"></i> Technology Partners</div>
+      <h2 class="section-title">Authorized Partner of <span>World's Leading Brands</span></h2>
+      <p class="section-desc mx-auto">We work directly with global technology leaders so you get genuine products, better pricing, and full warranty support.</p>
+    </div>
+    <div class="mb-3 reveal">
+      <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);text-align:center;margin-bottom:1.5rem">Hardware &amp; Device Partners</div>
+    </div>
+    <div class="partner-logos-row reveal reveal-delay-1">
+      <div class="partner-logo-item">
+        <i class="bi bi-laptop" style="font-size:1.4rem;color:#0076CE"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#0076CE;letter-spacing:-0.03em">Dell</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-pc-display-horizontal" style="font-size:1.4rem;color:#0096D6"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#0096D6;letter-spacing:-0.03em">HP</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-laptop" style="font-size:1.4rem;color:#E2231A"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#E2231A;letter-spacing:-0.02em">Lenovo</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-apple" style="font-size:1.5rem;color:#1d1d1f"></i>
+        <span style="font-weight:700;font-size:1.05rem;color:#1d1d1f;letter-spacing:-0.04em">Apple</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-phone" style="font-size:1.4rem;color:#1428A0"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#1428A0;letter-spacing:-0.02em">Samsung</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-printer" style="font-size:1.4rem;color:#0067B8"></i>
+        <span style="font-weight:800;font-size:1rem;color:#0067B8;letter-spacing:-0.02em">Epson</span>
+      </div>
+    </div>
+    <div class="mt-4 mb-3 reveal">
+      <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-light);text-align:center;margin-bottom:1.5rem">Network, Cloud &amp; Security Partners</div>
+    </div>
+    <div class="partner-logos-row reveal reveal-delay-2">
+      <div class="partner-logo-item">
+        <i class="bi bi-router" style="font-size:1.4rem;color:#1BA0D7"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#1BA0D7;letter-spacing:-0.02em">Cisco</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-shield-lock" style="font-size:1.4rem;color:#EE3124"></i>
+        <span style="font-weight:800;font-size:1rem;color:#EE3124;letter-spacing:-0.02em">Fortinet</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-cloud" style="font-size:1.4rem;color:#FF9900"></i>
+        <span style="font-weight:800;font-size:1.1rem;color:#FF9900;letter-spacing:-0.03em">AWS</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-microsoft" style="font-size:1.4rem;color:#0067B8"></i>
+        <span style="font-weight:700;font-size:1.05rem;color:#0067B8;letter-spacing:-0.02em">Microsoft</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-cloud-check" style="font-size:1.4rem;color:#4285F4"></i>
+        <span style="font-weight:700;font-size:1.05rem;background:linear-gradient(90deg,#4285F4,#EA4335,#FBBC05,#34A853);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-0.02em">Google</span>
+      </div>
+      <div class="partner-logo-sep"></div>
+      <div class="partner-logo-item">
+        <i class="bi bi-wifi" style="font-size:1.4rem;color:#0559C9"></i>
+        <span style="font-weight:800;font-size:1rem;color:#0559C9;letter-spacing:-0.01em">Ubiquiti</span>
+      </div>
+    </div>
+    <div class="d-flex justify-content-center gap-3 flex-wrap mt-5 reveal reveal-delay-3">
+      <div style="display:flex;align-items:center;gap:0.5rem;background:var(--accent);border:1px solid rgba(13,148,136,0.2);padding:0.5rem 1.1rem;border-radius:100px;font-size:0.82rem;font-weight:600;color:var(--primary-dark)"><i class="bi bi-patch-check-fill" style="color:var(--primary)"></i> Authorized Reseller</div>
+      <div style="display:flex;align-items:center;gap:0.5rem;background:var(--accent);border:1px solid rgba(13,148,136,0.2);padding:0.5rem 1.1rem;border-radius:100px;font-size:0.82rem;font-weight:600;color:var(--primary-dark)"><i class="bi bi-shield-fill-check" style="color:var(--primary)"></i> Official Warranty Support</div>
+      <div style="display:flex;align-items:center;gap:0.5rem;background:var(--accent);border:1px solid rgba(13,148,136,0.2);padding:0.5rem 1.1rem;border-radius:100px;font-size:0.82rem;font-weight:600;color:var(--primary-dark)"><i class="bi bi-award-fill" style="color:var(--primary)"></i> Certified Service Centre</div>
+      <div style="display:flex;align-items:center;gap:0.5rem;background:var(--accent);border:1px solid rgba(13,148,136,0.2);padding:0.5rem 1.1rem;border-radius:100px;font-size:0.82rem;font-weight:600;color:var(--primary-dark)"><i class="bi bi-tags-fill" style="color:var(--primary)"></i> Best-Price Guarantee</div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" style="background:var(--accent)">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="text-center mb-5 reveal">
+          <div class="section-label mx-auto"><i class="bi bi-question-circle"></i> FAQ</div>
+          <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+          <p class="section-desc mx-auto">Everything you need to know about MicroHub's products, services, and getting started.</p>
+        </div>
+        <div class="accordion accordion-custom" id="homepage-faq">
+          <div class="accordion-item reveal">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h1" aria-expanded="true">
+                <i class="bi bi-question-circle me-3" style="color:var(--primary);flex-shrink:0"></i>
+                What exactly does MicroHub offer?
+              </button>
+            </h2>
+            <div id="faq-h1" class="accordion-collapse collapse show" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                MicroHub is a complete enterprise technology company. We offer three business verticals under one roof: <strong>Software Solutions</strong> (CRM, ERP, Payroll, Inventory, etc.), <strong>IT Infrastructure Services</strong> (server setup, networking, cybersecurity, AMC), and <strong>Hardware Procurement</strong> (laptops, desktops, networking equipment from Dell, HP, Cisco, Apple, and others). You get one partner for your entire technology stack.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-1">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h2">
+                <i class="bi bi-currency-rupee me-3" style="color:var(--primary);flex-shrink:0"></i>
+                How is MicroHub priced? Are there hidden charges?
+              </button>
+            </h2>
+            <div id="faq-h2" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                MicroHub's software is subscription-based &mdash; starting from &#8377;2,999/month. There are <strong>no hidden fees, no setup charges</strong>, and no long-term contracts required. All plans include a 14-day free trial with full feature access. GST invoices are issued for all transactions. <a href="insights/pricing.html" class="text-primary fw-600">View full pricing &rarr;</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-2">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h3">
+                <i class="bi bi-lightning-charge me-3" style="color:var(--primary);flex-shrink:0"></i>
+                How long does it take to go live with MicroHub software?
+              </button>
+            </h2>
+            <div id="faq-h3" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                Most businesses are fully onboarded within <strong>1&ndash;3 business days</strong> for our standard software modules. Our dedicated onboarding team handles data migration, team training, and configuration. Enterprise customers with custom integrations typically go live within 2&ndash;4 weeks.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h4">
+                <i class="bi bi-geo-alt me-3" style="color:var(--primary);flex-shrink:0"></i>
+                Which cities does MicroHub serve for hardware and IT services?
+              </button>
+            </h2>
+            <div id="faq-h4" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                We provide on-site IT services across <strong>Mumbai, Pune, Navi Mumbai, Thane, Nashik, Aurangabad</strong>, and all major Maharashtra cities. For hardware procurement, we deliver PAN India with same-day delivery available in Mumbai. Our remote support services cover businesses across all of India.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-1">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h5">
+                <i class="bi bi-shield-check me-3" style="color:var(--primary);flex-shrink:0"></i>
+                Is MicroHub's software compliant with Indian regulations?
+              </button>
+            </h2>
+            <div id="faq-h5" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                Yes. Our software is built <strong>India-first</strong>. The financial and payroll modules comply with <strong>GST rules, TDS, PF, ESIC, and India's DPDP Act 2023</strong>. Our HR module follows all major Indian labour laws including the Labour Codes. All data is stored on Indian servers by default.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-2">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h6">
+                <i class="bi bi-headset me-3" style="color:var(--primary);flex-shrink:0"></i>
+                What kind of support does MicroHub provide?
+              </button>
+            </h2>
+            <div id="faq-h6" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                All plans include <strong>email and knowledge-base support</strong>. Growth and Enterprise plans include <strong>live chat and phone support</strong>. Enterprise customers get a <strong>dedicated account manager</strong> and priority 4-hour SLA for critical issues. On-site support is available in our serviceable locations.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item reveal reveal-delay-3">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-h7">
+                <i class="bi bi-arrow-repeat me-3" style="color:var(--primary);flex-shrink:0"></i>
+                Can I migrate data from my existing software to MicroHub?
+              </button>
+            </h2>
+            <div id="faq-h7" class="accordion-collapse collapse" data-bs-parent="#homepage-faq">
+              <div class="accordion-body">
+                Absolutely. Our team assists with data migration from popular platforms including <strong>Tally, Zoho, Salesforce, SAP, Microsoft Dynamics, and custom spreadsheets</strong>. Migration support is included free of charge for Growth and Enterprise plans.
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5 reveal">
+          <p class="text-muted mb-3">Still have questions? We're happy to help.</p>
+          <a href="get-started/signup.html" class="btn-primary-custom me-3">Talk to Sales <i class="bi bi-arrow-right"></i></a>
+          <a href="insights/knowledge-base.html" class="btn-outline-custom">Browse Knowledge Base</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container position-relative" style="z-index:1">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center reveal">
+        <div class="section-label mx-auto" style="background:rgba(255,255,255,0.2);color:var(--white);border:1px solid rgba(255,255,255,0.3)">
+          <i class="bi bi-rocket-takeoff"></i> Get Started Today
+        </div>
+        <h2 style="color:var(--white);font-size:clamp(2rem,4vw,3rem);margin-bottom:1.25rem">
+          Ready to Transform Your Business Technology?
+        </h2>
+        <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;margin-bottom:2.5rem;max-width:560px;margin-left:auto;margin-right:auto">
+          Join 500+ businesses that trust MicroHub for their complete technology stack. Start your 14-day free trial today &mdash; no credit card required.
+        </p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a href="get-started/signup.html" class="btn-white-custom">
+            Start Free Trial <i class="bi bi-arrow-right"></i>
+          </a>
+          <a href="get-started/signup.html" class="btn-outline-custom" style="border-color:rgba(255,255,255,0.4);color:var(--white)">
+            <i class="bi bi-calendar-check"></i> Book a Demo
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

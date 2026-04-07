@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticketing Management — MicroHub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../assets/css/components.css">
+  <link rel="stylesheet" href="../../assets/css/animations.css">
+  <link rel="stylesheet" href="../../assets/css/responsive.css">
+  <link rel="stylesheet" href="solutions.css">
+  <link rel="stylesheet" href="./css/financial.css">
+</head>
+
+<body class="page-ticketing">
+  <div id="navbar-root" data-include="../../components/navbar.html"></div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="../../index.html" class="mob-link">Home</a>
+    <a href="../../insights/blog.html" class="mob-link">Blog</a>
+    <a href="../../get-started/signup.html" class="mob-link" style="color:var(--primary-light)">Sign Up</a>
+  </div>
+
+  <!-- Hero Section with Parallax -->
+  <section class="page-hero" id="hero">
+    <div class="hero-bg-image parallax-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container position-relative" style="z-index:2">
+      <div class="breadcrumb-custom" data-aos="fade-down" data-aos-duration="800"><a href="../../index.html">Home</a><span>/</span><span>Ticketing Management</span></div>
+      <div class="col-lg-8">
+        <div class="section-label" style="background:rgba(53,81,106,0.2);color:#35516A" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100"><i class="bi bi-ticket-perforated"></i> Support & Service</div>
+        <h1 style="color:var(--white)" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">Seamless Ticketing for Modern Support Teams</h1>
+        <p style="color:rgba(255,255,255,0.7);font-size:1.1rem;margin-top:1.25rem;max-width:600px" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">Centralize, prioritize, and resolve customer issues faster than ever — all from one intelligent workspace.</p>
+        <div class="d-flex gap-3 mt-4 flex-wrap" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+          <a href="../../get-started/signup.html" class="btn-primary-custom">Get Started <i class="bi bi-arrow-right"></i></a>
+          <a href="../../insights/pricing.html" class="btn-outline-custom" style="border-color:rgba(255,255,255,0.3);color:var(--white)">View Pricing</a>
+        </div>
+      </div>
+    </div>
+   
+  </section>
+
+  <!-- Stats Section with Counter Animation -->
+  <div class="fin-stats-wrap">
+    <div class="container">
+      <div class="fin-stats-grid">
+        <div class="fin-stat-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0"><strong style="color: #cfe6ff;">&lt;45s</strong><span>Avg. first response time</span></div>
+        <div class="fin-stat-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100"><strong style="color: #cfe6ff;">99.9%</strong><span>Ticket SLA adherence</span></div>
+        <div class="fin-stat-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200"><strong style="color: #cfe6ff;">AI Triage</strong><span>Smart prioritization & routing</span></div>
+        <div class="fin-stat-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300"><strong style="color: #cfe6ff;">Omnichannel</strong><span>Email, chat & social inbox</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Workflow Process Section (Tickets, Prioritization, Resolution) -->
+  <section id="fin-process" class="fin-section fin-section-anchor">
+    <div class="container">
+      <div class="fin-head center">
+        <span class="fin-eyebrow" data-aos="fade-up" data-aos-duration="600"><i class="bi bi-graph-up"></i> End-to-End Ticketing Operations — From Inbox to Resolution</span>
+        <h2 data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">From ticket creation to customer satisfaction, every step is automated.</h2>
+        <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">MicroHub transforms customer support with intelligent ticket lifecycle management — from the first “Hello” to closed-loop feedback and analytics.</p>
+      </div>
+      <div class="fin-grid-3">
+        <article class="fin-process-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
+          <span class="fin-process-index">01</span>
+          <h3 style="color: #cfe6ff;">Ticket Creation & Intake</h3>
+          <p>Capture tickets from email, web forms, WhatsApp, chat, and social media. Auto-create tickets from missed calls or voice mails with smart context.</p>
+          <div class="process-hover-line"></div>
+        </article>
+        <article class="fin-process-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+          <span class="fin-process-index">02</span>
+          <h3 style="color: #cfe6ff;">Smart Prioritization & Routing</h3>
+          <p>AI-powered urgency detection, skill-based assignment, round-robin distribution, and SLA-driven escalations. Never drop a high-priority issue again.</p>
+          <div class="process-hover-line"></div>
+        </article>
+        <article class="fin-process-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+          <span class="fin-process-index">03</span>
+          <h3 style="color: #cfe6ff;">Resolution & Analytics</h3>
+          <p>Collaborative internal notes, canned responses, automated follow-ups, CSAT surveys, and real-time dashboards to measure team performance.</p>
+          <div class="process-hover-line"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Tickets Deep Dive (Unified Inbox) -->
+  <section id="fin-accounting" class="fin-section fin-section-anchor">
+    <div class="container">
+      <div class="fin-grid-2-equal">
+        <div class="fin-visual-card-equal" data-aos="fade-right" data-aos-duration="800">
+          <span class="fin-visual-kicker"><i class="bi bi-inbox"></i> Unified Inbox – All Conversations in One Place</span>
+          <div class="fin-media-container">
+            <img src="https://static.vecteezy.com/system/resources/previews/015/939/308/non_2x/financial-management-planning-and-control-financial-resources-to-maximize-profit-and-revenue-capital-credit-and-cash-management-concept-businessman-analyze-financial-resource-with-growth-profit-vector.jpg" alt="Ticketing Dashboard" class="fin-media-image">
+          </div>
+          <div class="fin-chip-row">
+            <span class="fin-chip"><i class="bi bi-envelope-plus"></i> Email-to-Ticket</span>
+            <span class="fin-chip"><i class="bi bi-whatsapp"></i> WhatsApp Integration</span>
+            <span class="fin-chip"><i class="bi bi-chat-dots"></i> Live Chat</span>
+            <span class="fin-chip"><i class="bi bi-facebook"></i> Social DMs</span>
+          </div>
+        </div>
+        <div class="fin-content-equal" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+          <span class="fin-eyebrow"><i class="bi bi-journal-bookmark-fill"></i> Ticketing Deep Dive</span>
+          <h2>Centralize All Customer Conversations</h2>
+          <p>Stop juggling multiple platforms. MicroHub aggregates every support request into a single, beautiful interface — complete with customer context and interaction history.</p>
+          <div class="fin-feature-list">
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-envelope-open"></i></span><div><h3 style="color: #cfe6ff;">Multi-Channel Intake</h3><p>Email, web forms, live chat, WhatsApp, Instagram, Facebook — all become tickets automatically with smart tagging.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-person-badge"></i></span><div><h3 style="color: #cfe6ff;">Customer 360° View</h3><p>See past tickets, purchase history, sentiment score, and preferred channel right inside the ticket sidebar.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-funnel"></i></span><div><h3 style="color: #cfe6ff;">Smart Views & Filters</h3><p>Saved filters for urgent, unassigned, overdue, or high-value customers. Custom columns and bulk actions.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-download"></i></span><div><h3 style="color: #cfe6ff;">Export & Audit</h3><p>Export ticket data, conversation threads, and agent performance metrics in CSV or PDF for compliance.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Smart Prioritization & Automation (reverse layout) -->
+  <section id="fin-validation" class="fin-section fin-section-anchor">
+    <div class="container">
+      <div class="fin-grid-2-equal reverse">
+        <div class="fin-content-equal" data-aos="fade-right" data-aos-duration="800">
+          <span class="fin-eyebrow"><i class="bi bi-robot"></i> AI-Powered Automation – Work Smarter, Not Harder</span>
+          <h2>Prioritize, Route, and Automate Like a Fortune 500 Team</h2>
+          <p>Let AI read, classify, and route tickets based on urgency, language, sentiment, and intent. Automate repetitive tasks with no-code workflows.</p>
+          <div class="fin-feature-list">
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-layers"></i></span><div><h3 style="color: #cfe6ff;">Intelligent Triage</h3><p>Auto-detect urgent keywords (e.g., "refund", "broken", "critical") and escalate to senior agents instantly.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-diagram-3"></i></span><div><h3 style="color: #cfe6ff;">Skill-Based Routing</h3><p>Route technical issues to Tier 2, billing to finance, and general queries to frontline — based on ticket content.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-clock-history"></i></span><div><h3 style="color: #cfe6ff;">SLA & Escalation Engine</h3><p>Define response/resolution SLAs per priority. Auto-escalate breached tickets to managers with notifications.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-magic"></i></span><div><h3 style="color: #cfe6ff;">No-Code Workflow Builder</h3><p>Create automation rules: assign, tag, send auto-replies, or trigger webhooks — all without a single line of code.</p></div></div>
+          </div>
+        </div>
+        <div class="fin-visual-card-equal" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+          <span class="fin-visual-kicker"><i class="bi bi-diagram-3"></i> AI Routing Workflow</span>
+          <div class="fin-media-container">
+            <div class="fin-compliance-animation">
+              <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="70" width="70" height="40" rx="8" fill="rgba(53,81,106,0.2)" stroke="#35516A" stroke-width="1.5"/>
+                <text x="55" y="93" font-size="9" fill="#cfe6ff" text-anchor="middle">Ticket In</text>
+                <path d="M90 90 L125 90" stroke="#35516A" stroke-width="2"/>
+                <rect x="125" y="50" width="80" height="80" rx="8" fill="rgba(53,81,106,0.3)" stroke="#35516A" stroke-width="1.5"/>
+                <text x="165" y="75" font-size="8" fill="#cfe6ff" text-anchor="middle">AI Engine</text>
+                <text x="165" y="95" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Sentiment</text>
+                <text x="165" y="110" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Intent</text>
+                <path d="M205 90 L240 90" stroke="#35516A" stroke-width="2"/>
+                <rect x="240" y="60" width="60" height="60" rx="8" fill="rgba(53,81,106,0.2)" stroke="#35516A" stroke-width="1.5"/>
+                <text x="270" y="83" font-size="8" fill="#cfe6ff" text-anchor="middle">Agent</text>
+                <text x="270" y="100" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Queue</text>
+                <text x="160" y="170" font-size="10" fill="rgba(255,255,255,0.6)" text-anchor="middle">Auto-assign based on skills & workload</text>
+                <rect x="60" y="185" width="200" height="4" rx="2" fill="rgba(53,81,106,0.2)"/>
+                <rect x="60" y="185" width="192" height="4" rx="2" fill="#35516A"/>
+              </svg>
+            </div>
+          </div>
+          <div class="fin-chip-row">
+            <span class="fin-chip"><i class="bi bi-mic"></i> Voice intent</span>
+            <span class="fin-chip"><i class="bi bi-emoji-sunglasses"></i> Sentiment</span>
+            <span class="fin-chip"><i class="bi bi-tag"></i> Auto-tagging</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Collaboration & Internal Tools (Reconciliation style) -->
+  <section id="fin-reconciliation" class="fin-section fin-section-anchor">
+    <div class="container">
+      <div class="fin-grid-2-equal">
+        <div class="fin-visual-card-equal" data-aos="fade-right" data-aos-duration="800">
+          <span class="fin-visual-kicker"><i class="bi bi-people-fill"></i> Agent Collaboration – Resolve Faster Together</span>
+          <div class="fin-media-container">
+            <div class="fin-reconcile-animation">
+              <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="45" width="80" height="110" rx="8" fill="rgba(53,81,106,0.15)" stroke="#35516A" stroke-width="1.5"/>
+                <text x="70" y="70" font-size="9" fill="#cfe6ff" text-anchor="middle">Internal</text>
+                <text x="70" y="85" font-size="9" fill="#cfe6ff" text-anchor="middle">Notes</text>
+                <text x="70" y="105" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">@mentions</text>
+                <text x="70" y="120" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Time tracking</text>
+                <rect x="220" y="45" width="80" height="110" rx="8" fill="rgba(53,81,106,0.15)" stroke="#35516A" stroke-width="1.5"/>
+                <text x="260" y="70" font-size="9" fill="#cfe6ff" text-anchor="middle">Collision</text>
+                <text x="260" y="85" font-size="9" fill="#cfe6ff" text-anchor="middle">Detection</text>
+                <text x="260" y="105" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Canned</text>
+                <text x="260" y="120" font-size="8" fill="rgba(255,255,255,0.6)" text-anchor="middle">Responses</text>
+                <path d="M110 100 L220 100" stroke="#35516A" stroke-width="2" stroke-dasharray="4 2"/>
+                <circle cx="110" cy="100" r="4" fill="#35516A">
+                  <animate attributeName="cx" values="110;220;110" dur="2.5s" repeatCount="indefinite"/>
+                </circle>
+                <text x="160" y="170" font-size="10" fill="rgba(255,255,255,0.6)" text-anchor="middle">Real-time collaboration & knowledge base</text>
+                <rect x="60" y="185" width="200" height="4" rx="2" fill="rgba(53,81,106,0.2)"/>
+                <rect x="60" y="185" width="192" height="4" rx="2" fill="#35516A"/>
+              </svg>
+            </div>
+          </div>
+          <div class="fin-chip-row">
+            <span class="fin-chip"><i class="bi bi-file-text"></i> Knowledge Base</span>
+            <span class="fin-chip"><i class="bi bi-chat-square-quote"></i> Saved Replies</span>
+            <span class="fin-chip"><i class="bi bi-eye-slash"></i> Private notes</span>
+            <span class="fin-chip"><i class="bi bi-hourglass-split"></i> Time tracking</span>
+          </div>
+        </div>
+        <div class="fin-content-equal" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+          <span class="fin-eyebrow"><i class="bi bi-chat-left-text"></i> Agent Workspace – Built for Speed & Accuracy</span>
+          <h2>Collaborate, Share Knowledge, and Close Tickets in Record Time</h2>
+          <p>Equip your team with internal notes, collision detection, and a searchable knowledge base. Reduce resolution time by 40%.</p>
+          <div class="fin-feature-list">
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-chat-right-quote"></i></span><div><h3 style="color: #cfe6ff;">Internal Collaboration</h3><p>Add private notes, tag teammates with @mentions, and share ticket ownership without cluttering customer replies.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-book-half"></i></span><div><h3 style="color: #cfe6ff;">Knowledge Base Integration</h3><p>Suggest relevant articles to customers and agents. Convert resolved tickets into new help articles instantly.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-ui-radios"></i></span><div><h3 style="color: #cfe6ff;">Canned Responses & Macros</h3><p>Create reusable templates for common issues. Apply macros to add tags, change status, and send replies in one click.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-person-workspace"></i></span><div><h3 style="color: #cfe6ff;">Collision Detection</h3><p>See when multiple agents view or reply to the same ticket — prevent double responses and confusion.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Analytics & CSAT (reverse layout) -->
+  <section id="fin-sync" class="fin-section fin-section-anchor">
+    <div class="container">
+      <div class="fin-grid-2-equal reverse">
+        <div class="fin-content-equal" data-aos="fade-right" data-aos-duration="800">
+          <span class="fin-eyebrow"><i class="bi bi-bar-chart-steps"></i> Analytics & Customer Satisfaction</span>
+          <h2>Data-Driven Support: From Metrics to Insights</h2>
+          <p>Real-time dashboards, CSAT surveys, and agent performance reports help you continuously improve. Identify bottlenecks and celebrate wins.</p>
+          <div class="fin-feature-list">
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-pie-chart"></i></span><div><h3 style="color: #cfe6ff;">Live Dashboards</h3><p>Monitor ticket volume, first response time, resolution time, backlog, and SLA breaches — updated every minute.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-star"></i></span><div><h3 style="color: #cfe6ff;">CSAT & NPS Surveys</h3><p>Auto-send satisfaction surveys after ticket closure. Track trends, tag low scores, and trigger manager review.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-trophy"></i></span><div><h3 style="color: #cfe6ff;">Agent Performance</h3><p>Leaderboards, resolution rate, customer feedback per agent — perfect for coaching and rewards.</p></div></div>
+            <div class="fin-feature-item"><span class="fin-feature-icon"><i class="bi bi-archive"></i></span><div><h3 style="color: #cfe6ff;">Export & Share</h3><p>Schedule weekly reports, export raw data, and integrate with BI tools like Tableau or PowerBI.</p></div></div>
+          </div>
+        </div>
+        <div class="fin-visual-card-equal" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+          <span class="fin-visual-kicker"><i class="bi bi-journal-richtext"></i> Real-Time Support Analytics</span>
+          <div class="fin-media-container">
+            <div class="fin-report-animation">
+              <svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="40" y="50" width="80" height="100" rx="8" fill="rgba(53,81,106,0.1)" stroke="rgba(53,81,106,0.4)" stroke-width="1"/>
+                <rect x="130" y="50" width="80" height="100" rx="8" fill="rgba(53,81,106,0.1)" stroke="rgba(53,81,106,0.4)" stroke-width="1"/>
+                <rect x="220" y="50" width="60" height="100" rx="8" fill="rgba(53,81,106,0.1)" stroke="rgba(53,81,106,0.4)" stroke-width="1"/>
+                <rect x="55" y="70" width="50" height="6" rx="3" fill="#35516A"/>
+                <rect x="55" y="85" width="40" height="6" rx="3" fill="rgba(53,81,106,0.5)"/>
+                <rect x="55" y="100" width="35" height="6" rx="3" fill="rgba(53,81,106,0.3)"/>
+                <rect x="145" y="70" width="50" height="6" rx="3" fill="#4a6d8a"/>
+                <rect x="145" y="85" width="45" height="6" rx="3" fill="rgba(74,109,138,0.5)"/>
+                <rect x="145" y="100" width="30" height="6" rx="3" fill="rgba(74,109,138,0.3)"/>
+                <rect x="235" y="70" width="30" height="40" rx="3" fill="#2a4054"/>
+                <text x="160" y="170" font-size="10" fill="rgba(255,255,255,0.6)" text-anchor="middle">CSAT trend & agent leaderboard</text>
+                <rect x="80" y="185" width="160" height="4" rx="2" fill="rgba(53,81,106,0.2)"/>
+                <rect x="80" y="185" width="160" height="4" rx="2" fill="#35516A">
+                  <animate attributeName="width" values="0;160;160" dur="3s" repeatCount="indefinite"/>
+                </rect>
+              </svg>
+            </div>
+          </div>
+          <div class="fin-chip-row">
+            <span class="fin-chip"><i class="bi bi-graph-up"></i> FRT / ART</span>
+            <span class="fin-chip"><i class="bi bi-emoji-smile"></i> CSAT score</span>
+            <span class="fin-chip"><i class="bi bi-download"></i> Export reports</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Deployment Readiness Section -->
+  <section class="fin-section">
+    <div class="container">
+      <div class="fin-head center">
+        <span class="fin-eyebrow" data-aos="fade-up" data-aos-duration="600"><i class="bi bi-boxes"></i> Deployment Readiness</span>
+        <h2 data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Ticketing that scales with your customer base.</h2>
+        <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">From a lean startup to enterprise customer service operations, MicroHub adapts to your workflows without painful migrations.</p>
+      </div>
+      <div class="fin-tool-grid">
+        <article class="fin-tool-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0"><span class="fin-feature-icon mx-auto mb-3" style="width:48px; margin:0 auto 1rem auto;"><i class="bi bi-phone"></i></span><h3 style="color: #cfe6ff;">Mobile Agent App</h3><p>Respond to tickets, add notes, and change status on the go. Push notifications for urgent issues.</p><div class="tool-hover-effect"></div></article>
+        <article class="fin-tool-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100"><span class="fin-feature-icon mx-auto mb-3" style="width:48px; margin:0 auto 1rem auto;"><i class="bi bi-window-sidebar"></i></span><h3 style="color: #cfe6ff;">Web Dashboard + Reports</h3><p>Role-based access for agents, supervisors, and admins. Custom views for every team.</p><div class="tool-hover-effect"></div></article>
+        <article class="fin-tool-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200"><span class="fin-feature-icon mx-auto mb-3" style="width:48px; margin:0 auto 1rem auto;"><i class="bi bi-braces"></i></span><h3 style="color: #cfe6ff;">API-First Architecture</h3><p>Integrate with CRMs, Slack, Microsoft Teams, or your internal tools via webhooks and REST APIs.</p><div class="tool-hover-effect"></div></article>
+        <article class="fin-tool-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300"><span class="fin-feature-icon mx-auto mb-3" style="width:48px; margin:0 auto 1rem auto;"><i class="bi bi-building"></i></span><h3 style="color: #cfe6ff;">Multi-Brand Ready</h3><p>Support multiple products or brands from one dashboard. Isolated ticket views per brand.</p><div class="tool-hover-effect"></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rules and Policies Section -->
+  <section id="fin-rules" class="fin-section fin-rule-band" style="background-color: #35516A;">
+    <div class="container">
+      <div class="fin-head center">
+        <span class="fin-eyebrow" data-aos="fade-up" data-aos-duration="600"><i class="bi bi-sliders2"></i> Automation & Policy Engine</span>
+        <h2 data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">Intelligent rules that keep your support consistent and compliant.</h2>
+        <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">Define business rules for triage, escalation, data privacy, and customer communication — all without code.</p>
+      </div>
+      <div class="fin-rule-grid">
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="0"><span class="fin-rule-tag">SLA Policies</span><h3 style="color: #cfe6ff;">Response & resolution SLAs</h3><p>Per ticket type, customer tier, or priority. Auto-escalation on breach.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="50"><span class="fin-rule-tag">Assignment</span><h3 style="color: #cfe6ff;">Round-robin & load balancing</h3><p>Distribute tickets evenly among online agents based on current workload.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="100"><span class="fin-rule-tag">Data Privacy</span><h3 style="color: #cfe6ff;">PII masking & GDPR</h3><p>Auto-redact credit cards, emails, or phone numbers from ticket history.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="150"><span class="fin-rule-tag">Auto-Resolution</span><h3 style="color: #cfe6ff;">Bot suggestion & closure</h3><p>Suggest KB articles, auto-close idle tickets, and trigger follow-up surveys.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="200"><span class="fin-rule-tag">Business Hours</span><h3 style="color: #cfe6ff;">Calendar-aware routing</h3><p>Set different rules for after-hours, holidays, and weekend shifts.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="250"><span class="fin-rule-tag">Audit Logs</span><h3 style="color: #cfe6ff;">Immutable change history</h3><p>Track every edit, status change, assignment, and customer reply for compliance.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="300"><span class="fin-rule-tag">Role Permissions</span><h3 style="color: #cfe6ff;">Granular access control</h3><p>View-only for auditors, edit for agents, bulk actions for managers.</p></article>
+        <article class="fin-rule-card" data-aos="fade-up" data-aos-duration="500" data-aos-delay="350"><span class="fin-rule-tag">Satisfaction Triggers</span><h3 style="color: #cfe6ff;">Low CSAT alerts</h3><p>Notify manager when a ticket receives 1-star rating for immediate recovery.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container position-relative">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0"><div class="stat-number"><span class="counter-num" style="color: #cfe6ff;" data-target="2500" data-suffix="+">2500+</span></div><div class="stat-label">Businesses Trust</div></div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100"><div class="stat-number"><span class="counter-num" style="color: #cfe6ff;" data-target="98" data-suffix="%">98%</span></div><div class="stat-label">CSAT Score</div></div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200"><div class="stat-number"><span class="counter-num" style="color: #cfe6ff;" data-target="55" data-suffix="%">55%</span></div><div class="stat-label">Faster Resolution</div></div>
+        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300"><div class="stat-number"><span class="counter-num" style="color: #cfe6ff;" data-target="24" data-suffix="/7">24/7</span></div><div class="stat-label">Automated Support</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="premium-single-faq" style="background: var(--white); padding: 60px 0;">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="premium-single-title" data-aos="fade-up" data-aos-duration="600">Everything about <span>Ticketing Management</span>
+        <div class="premium-single-line" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="premium-single-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+            <div class="premium-single-card-inner">
+              <div class="card-deco-left"></div>
+              <div class="card-deco-right"></div>
+              <div class="card-glow-effect"></div>
+              <div class="premium-single-icon-box"><i class="bi bi-ticket-perforated"></i><div class="icon-glow"></div><div class="icon-ring"></div></div>
+              <div class="premium-faq-grid">
+                <div class="premium-faq-col">
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">01</span><h4>How does ticket creation work across channels?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Any incoming email, chat message, WhatsApp text, or social DM becomes a ticket automatically. Web forms and missed calls also generate tickets with rich context.</p></div></div>
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">02</span><h4>Can I automate ticket assignment?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Yes, set skill-based routing, round-robin, or workload-based assignment. AI can also detect urgency and route to senior agents.</p></div></div>
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">03</span><h4>Does MicroHub offer SLA management?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Absolutely. Define first response time and resolution SLAs per priority. Automatic escalation and breach notifications included.</p></div></div>
+                </div>
+                <div class="premium-faq-col">
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">04</span><h4>Can I import existing tickets from other systems?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Yes, import via CSV/JSON or use our API to migrate from Zendesk, Freshdesk, or any other platform seamlessly.</p></div></div>
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">05</span><h4>What kind of reports are available?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Live dashboards: ticket volume, FRT, ART, agent workload, CSAT trends, and custom reports with export options.</p></div></div>
+                  <div class="premium-faq-item"><div class="premium-faq-header" onclick="toggleSingleFAQ(this)"><div class="premium-faq-title-group"><span class="premium-faq-number">06</span><h4>Is it secure and compliant?</h4></div><div class="premium-faq-toggle-box"><i class="bi bi-plus-lg"></i></div></div><div class="premium-faq-content"><p>Enterprise-grade security with role-based access, audit logs, PII masking, and GDPR compliance built-in.</p></div></div>
+                </div>
+              </div>
+              <div class="premium-faq-decoration"><div class="deco-dot"></div><div class="deco-line"></div><div class="deco-dot"></div></div>
+            </div>
+            <div class="premium-single-footer text-center mt-5"><div class="premium-help-single"><i class="bi bi-kanban"></i><p>Still have questions? <a href="../../get-started/contact.html">Talk to our support team <i class="bi bi-arrow-right"></i></a></p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Enhanced CTA Section with Background Image -->
+<section class="cta-section-enhanced">
+  <div class="cta-bg-image"></div>
+  <div class="cta-particles">
+    <div class="particle" style="width: 40px; height: 40px; top: 70%; left: 15%; --duration: 10s; --delay: 2s;"></div>
+    <div class="particle" style="width: 30px; height: 30px; top: 30%; left: 85%; --duration: 14s; --delay: 1s;"></div>
+    <div class="particle" style="width: 25px; height: 25px; top: 20%; left: 20%; --duration: 9s; --delay: 0.5s;"></div>
+    <div class="particle" style="width: 35px; height: 35px; top: 60%; left: 45%; --duration: 13s; --delay: 2.5s;"></div>
+    <div class="particle" style="width: 45px; height: 45px; top: 40%; left: 70%; --duration: 15s; --delay: 1.5s;"></div>
+    <div class="particle" style="width: 20px; height: 20px; top: 85%; left: 55%; --duration: 8s; --delay: 4s;"></div>
+  </div>
+  <div class="cta-glow-border"></div>
+  <div class="container position-relative" style="z-index: 2; text-align: center">
+    <div class="cta-content">
+      <div class="reveal">
+        <h2 class="cta-heading">Transform Your Customer Support Experience Today</h2>
+        <p class="cta-description">
+          Resolve tickets faster, delight customers, and gain actionable insights — all from one intelligent platform.
+        </p>
+        <div class="d-flex gap-4 justify-content-center flex-wrap">
+          <a href="../../get-started/signup.html" class="cta-btn-primary hover-lift">
+            <i class="bi bi-ticket-perforated"></i> Start Free Trial 
+            <i class="bi bi-arrow-right-short"></i>
+          </a>
+          <a href="../../insights/case-studies.html" class="cta-btn-secondary hover-lift">
+            <i class="bi bi-bar-chart-line"></i> See Live Demo
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <div id="footer-root" data-include="../../components/footer.html"></div>
+  <button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../../assets/js/navigation.js"></script>
+  <script src="../../assets/js/animations.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script src="../../assets/js/component-loader.js"></script>
+  <script src="solutions.js"></script>
+  <script src="./js/financial.js"></script>
+  <script>function toggleSingleFAQ(header){const item=header.closest('.premium-faq-item');const content=item.querySelector('.premium-faq-content');const icon=header.querySelector('.premium-faq-toggle-box i');if(item.classList.contains('active')){item.classList.remove('active');content.style.maxHeight=null;icon.classList.remove('bi-dash-lg');icon.classList.add('bi-plus-lg');}else{item.classList.add('active');content.style.maxHeight=content.scrollHeight+"px";icon.classList.remove('bi-plus-lg');icon.classList.add('bi-dash-lg');}}</script>
+</body>
+
+</html>
